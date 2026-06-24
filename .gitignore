@@ -1,0 +1,21 @@
+# Generiertes Xcode-/Safari-Projekt – lokal per ./build.sh erzeugen
+xcode/
+
+# macOS
+.DS_Store
+
+# Editoren / Tooling
+.vscode/
+.idea/
+*.swp
+
+# Umgebungs- und Geheimdateien
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.cer
+
+# Claude Code
+CLAUDE.md
+.claude/
